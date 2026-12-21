@@ -9,7 +9,7 @@ const Home = async () => {
       <main className="flex flex-col items-center">
         <Image
           alt="Company"
-          src="/logo.png"
+          src="/logo.svg"
           className="mt-32 rounded-lg"
           height={128}
           width={128}

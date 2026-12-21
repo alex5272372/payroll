@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1600 1600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF6F8"/>
+      <stop offset="1" stop-color="#DDE8EE"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="1600" y2="1600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E2234"/>
+      <stop offset="1" stop-color="#133047"/>
+    </linearGradient>
+    <mask id="eight" maskUnits="userSpaceOnUse" x="700" y="800" width="500" height="720">
+      <rect x="700" y="800" width="500" height="720" fill="white"/>
+      <circle cx="950" cy="1031" r="75" fill="black"/>
+      <circle cx="950" cy="1287" r="75" fill="black"/>
+    </mask>
+    <mask id="eight-small" maskUnits="userSpaceOnUse" x="1150" y="660" width="250" height="320">
+      <rect x="1150" y="660" width="250" height="320" fill="white"/>
+      <circle cx="1276" cy="769" r="24" fill="black"/>
+      <circle cx="1276" cy="867" r="24" fill="black"/>
+    </mask>
+  </defs>
+  <rect width="1600" height="1600" rx="230" fill="url(#bg)"/>
+  <g transform="translate(-27 0)" fill="url(#fg)">
+    <rect x="292" y="118" width="560" height="88" rx="24"/>
+    <rect x="800" y="118" width="52" height="88"/>
+    <path d="M844.5 118A326.5 326.5 0 0 1 844.5 771V683A238.5 238.5 0 0 0 844.5 206Z"/>
+    <rect x="498" y="683" width="360" height="88"/>
+    <path d="M316 259H927L1022 347H316A24 24 0 0 1 292 323V283A24 24 0 0 1 316 259Z"/>
+    <rect x="292" y="400" width="808" height="88" rx="24"/>
+    <path d="M316 541H1022L927 629H316A24 24 0 0 1 292 605V565A24 24 0 0 1 316 541Z"/>
+    <rect x="292" y="683" width="112" height="787" rx="24"/>
+    <rect x="498" y="683" width="112" height="787" rx="24"/>
+    <g mask="url(#eight)">
+      <circle cx="950" cy="1031" r="190"/>
+      <circle cx="950" cy="1287" r="190"/>
+    </g>
+    <g mask="url(#eight-small)">
+      <circle cx="1276" cy="769" r="75"/>
+      <circle cx="1276" cy="867" r="75"/>
+    </g>
+  </g>
+</svg>

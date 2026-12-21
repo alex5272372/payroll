@@ -29,7 +29,7 @@ const Layout = ({ children }: { children: React.ReactNode; }) => {
       <Link href="/">
         <Image
           alt="Logo"
-          src="/logo.png"
+          src="/logo.svg"
           className="h-8 w-8 rounded-md cursor-pointer"
           height={32}
           width={32}
